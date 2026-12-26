@@ -1,2 +1,0 @@
-Temporary GitHub write-permission test.
-Created by ChatGPT, then deleted after commit SHA verification.
